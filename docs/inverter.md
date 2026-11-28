@@ -1,0 +1,62 @@
+# invertString
+
+- `invertString('hello')` → `'olleh'`
+- `invertString('world')` → `'dlrow'`
+- `invertString('abc')` → `'cba'`
+- `invertString('node')` → `'edon'`
+- `invertString('test')` → `'tset'`
+- `invertString('a')` → `'a'`
+- `invertString('')` → `''`
+- `invertString('abba')` → `'abba'`
+- `invertString('level')` → `'level'`
+- `invertString('radar')` → `'radar'`
+- `invertString('casa')` → `'asac'`
+- `invertString('bola')` → `'alob'`
+- `invertString('livro')` → `'orvil'`
+- `invertString('mesa')` → `'asem'`
+- `invertString('janela')` → `'alenaj'`
+- `invertString('porta')` → `'atrop'`
+- `invertString('carro')` → `'orrac'`
+- `invertString('gato')` → `'otag'`
+- `invertString('cachorro')` → `'orrohcac'`
+- `invertString('sol')` → `'los'`
+- `invertString('lua')` → `'aul'`
+- `invertString('mar')` → `'ram'`
+- `invertString('rio')` → `'oir'`
+- `invertString('ceu')` → `'uec'`
+- `invertString('terra')` → `'arret'`
+- `invertString('fogo')` → `'ogof'`
+- `invertString('agua')` → `'auga'`
+- `invertString('vento')` → `'otnev'`
+- `invertString('pedra')` → `'ardep'`
+- `invertString('flor')` → `'rolf'`
+- `invertString('12345')` → `'54321'`
+- `invertString('0')` → `'0'`
+- `invertString('9876')` → `'6789'`
+- `invertString('2026')` → `'6202'`
+- `invertString('a b')` → `'b a'`
+- `invertString('ab cd')` → `'dc ba'`
+- `invertString('ola mundo')` → `'odnum alo'`
+- `invertString('JavaScript')` → `'tpircSavaJ'`
+- `invertString('Node.js')` → `'sj.edoN'`
+- `invertString('ESM')` → `'MSE'`
+- `invertString('src/app')` → `'ppa/crs'`
+- `invertString('foo-bar')` → `'rab-oof'`
+- `invertString('snake_case')` → `'esac_ekans'`
+- `invertString('CamelCase')` → `'esaClemaC'`
+- `invertString('x1y2z3')` → `'3z2y1x'`
+- `invertString('!?')` → `'?!'`
+- `invertString('a,b')` → `'b,a'`
+- `invertString('tab')` → `'bat'`
+- `invertString('racecar')` → `'racecar'`
+- `invertString('noon')` → `'noon'`
+- `invertString('stats')` → `'stats'`
+- `invertString('abcdef')` → `'fedcba'`
+- `invertString('zyxwvu')` → `'uvwxyz'`
+- `invertString('AbCd')` → `'dCbA'`
+- `invertString('hello world')` → `'dlrow olleh'`
+- `invertString('a😀b')` → `'b😀a'`
+- `invertString('😀')` → `'😀'`
+- `invertString('é')` → `'é'`
+- `invertString('ação')` → `'oãça'`
+- `invertString('ñandú')` → `'údnañ'`
