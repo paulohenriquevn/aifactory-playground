@@ -26,6 +26,9 @@ test('handles negative integers', () => {
 
 test('throws a TypeError for values that are not integers', () => {
   for (const value of [1.5, NaN, Infinity, -Infinity, '4', null, undefined, true, {}, [], 4n]) {
-    assert.throws(() => isEven(value), TypeError)
+    assert.throws(() => isEven(value), {
+      name: 'TypeError',
+      message: 'Expected an integer',
+    })
   }
 })
