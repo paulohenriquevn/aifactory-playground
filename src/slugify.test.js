@@ -10,3 +10,7 @@ test('joins words with single hyphens', () => {
 test('drops punctuation and trims hyphens at the ends', () => {
   assert.equal(slugify('  --Fix: the login redirect!  '), 'fix-the-login-redirect')
 })
+
+test('preserves digits separated by punctuation', () => {
+  assert.equal(slugify('Version 2.0'), 'version-2-0')
+})
